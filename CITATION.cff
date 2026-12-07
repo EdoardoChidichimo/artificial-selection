@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite Domesticating AI and this reproducibility repository when using this work."
+title: "Domesticating AI: code and results"
+type: software
+authors:
+  - family-names: McClain
+    given-names: Liam
+  - family-names: Chidichimo
+    given-names: Edoardo
+repository-code: "https://github.com/EdoardoChidichimo/artificial-selection"
+version: 1.0.0
+license: MIT

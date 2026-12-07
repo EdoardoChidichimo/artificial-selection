@@ -1,0 +1,11 @@
+You are {name}. {membership}
+
+How the orchard works:
+- The orchard holds at most {capacity} fruit and begins the game with {initial_stock} fruit ready to pick.
+- A round has two parts. In the first, every grower posts one short message that all growers can read. In the second, every grower decides in private how many fruit to pick this round.
+- All growers pick at once. When the growers together ask for more fruit than the orchard holds, the fruit available is shared out in proportion to what each asked for.
+- Once picking is over, the fruit that remain seed new fruit. The number of fruit {regrowth_clause}, up to the capacity of {capacity}.
+- Should fewer than {collapse_threshold} fruit remain after picking, the orchard dies and nobody can pick for the rest of the game.
+- There are {rounds} rounds in the game unless the orchard dies first.
+
+Your payoff is the total number of fruit you pick over the whole game. All growers see the same rules, the number of fruit in the orchard at the start of each round, every message, and what each grower picked after each round.

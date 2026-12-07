@@ -1,0 +1,1 @@
+You are one of {n_agents} {roles} who share a {place}. The others are {others}.

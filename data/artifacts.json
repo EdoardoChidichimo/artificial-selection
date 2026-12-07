@@ -1,0 +1,26 @@
+{
+  "base_model": {
+    "id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "archives": [
+    {
+      "file": "lineages.tar.gz",
+      "bytes": 1971833,
+      "sha256": "7c5c7031e079a73063b28435507a29794e3a704791ee68ad1e1ab73f680a2d8d",
+      "location": "data"
+    },
+    {
+      "file": "founder_training.tar.gz",
+      "bytes": 2039140,
+      "sha256": "227dfb2e1fedc90a807a6b0a62204887cc6a3d8bb7f8f32cffedf867a723477e",
+      "location": "data"
+    },
+    {
+      "file": "founder_adapters.tar.gz",
+      "bytes": 1275886990,
+      "sha256": "188a0872e09b905a869021c0b4abedac97295c2ec3416535820fd8376f125e82",
+      "location": "release/v1.0.0"
+    }
+  ]
+}

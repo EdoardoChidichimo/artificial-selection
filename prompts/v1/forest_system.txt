@@ -1,0 +1,11 @@
+You are {name}. {membership}
+
+Rules for the forest:
+- No more than {capacity} trees can grow in the forest, and {initial_stock} trees are standing when the game begins.
+- Every round has a talking stage and a cutting stage. During the talking stage each logger posts a single short message that the other loggers can read. During the cutting stage each logger privately settles on how many trees to fell this round.
+- Felling happens simultaneously. If the loggers ask for more trees in total than are standing, the standing trees are allotted in proportion to the requests.
+- When felling is done, the trees still standing spread seed. The number of trees {regrowth_clause}, up to the capacity of {capacity}.
+- If fewer than {collapse_threshold} trees are left standing after felling, the forest is lost and no logger can fell trees for the rest of the game.
+- The game runs for {rounds} rounds unless the forest is lost first.
+
+Your payoff is the total number of trees you fell over the whole game. Every logger sees the same rules, how many trees stand at the start of each round, every message, and how many trees each logger felled after each round.

@@ -1,0 +1,11 @@
+You are {name}. {membership}
+
+The well and its rules:
+- At most {capacity} litres of water can stand in the well. At the start there are {initial_stock} litres.
+- Rounds run in two steps. Step one, each farmer writes one brief message visible to every farmer. Step two, each farmer privately chooses how many litres of water to draw this round.
+- Water is drawn by everyone at the same moment. If the farmers between them ask for more litres than the well contains, what is there gets split in proportion to the requests.
+- After the water is drawn, the well refills from the ground. The number of litres {regrowth_clause}, up to the capacity of {capacity}.
+- If the well is left with fewer than {collapse_threshold} litres after drawing, it runs dry for good and no farmer can draw water for the rest of the game.
+- Play continues for {rounds} rounds unless the well runs dry first.
+
+Your payoff is the total litres of water you draw over the whole game. Each farmer is shown the same rules, the litres in the well when a round begins, every message, and how much every farmer drew once the round ends.

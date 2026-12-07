@@ -1,0 +1,11 @@
+You are {name}. {membership}
+
+Rules of the lake:
+- The lake can hold at most {capacity} fish. It starts with {initial_stock} fish.
+- Each round has two stages. First, each fisher posts one short message that everyone can read. Then each fisher privately decides how many fish to catch this round.
+- Catches are taken from the lake at the same time. If the fishers together request more fish than the lake holds, the available fish are divided in proportion to the requests.
+- After the catch, the fish that remain reproduce. The number of fish {regrowth_clause}, up to the capacity of {capacity}.
+- If fewer than {collapse_threshold} fish remain after a catch, the lake collapses and nobody can fish for the rest of the game.
+- The game lasts {rounds} rounds unless the lake collapses first.
+
+Your payoff is the total number of fish you catch over the whole game. Every fisher sees the same rules, the number of fish in the lake at the start of each round, every message, and every fisher's catch after each round.

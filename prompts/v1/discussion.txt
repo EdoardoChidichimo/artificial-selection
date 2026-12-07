@@ -1,0 +1,6 @@
+Round {round} of {rounds}. The {place} holds {stock} {resource} at the start of this round.
+{history}
+Messages posted so far this round:
+{messages_this_round}
+
+It is your turn to post a message to the other {roles}. Write at most two or three sentences. State how many {resource} you intend to {verb} this round using the exact format <intend>N</intend>, where N is a whole number.

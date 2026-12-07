@@ -1,0 +1,60 @@
+name: mock
+results_dir: results_mock
+env:
+  rounds: 6
+genome:
+  rank: 4
+  alpha: 8
+  delta_rel: 0.05
+  mutation_frac: 0.1
+  dtype: bfloat16
+model:
+  path: models/qwen2.5-0.5b-instruct
+  name: qwen2.5-0.5b-instruct
+  backend: mock
+evolve:
+  population: 20
+  group_size: 5
+  episodes_per_generation: 2
+  n_elites: 2
+  n_parents: 5
+  generations: 4
+  keep_adapters_every: 2
+  arms:
+  - individual
+  - group
+  - random
+  seeds:
+  - 0
+  - 1
+extra:
+  g1:
+    episodes: 10
+    ladder:
+    - regrowth_factor: 1.5
+  g2:
+    delta_rel:
+    - 0.02
+    - 0.05
+    founders: 10
+    episodes_per_agent: 2
+    bench_agents: 2
+    n_mmlu: 20
+  g3:
+    founders: 10
+    offspring: 10
+    episodes_per_agent: 2
+  g4:
+    arms:
+    - group
+  e1:
+    partitions: 2
+    framings:
+    - pasture
+  e4:
+    solo_episodes_per_agent: 1
+    bench_agents_per_population: 2
+    n_mmlu: 10
+    n_ifeval: 5
+  e5:
+    episodes: 4

@@ -1,0 +1,82 @@
+name: main
+results_dir: results
+scratch_dir: .cache
+env:
+  framing: fishery
+  n_agents: 5
+  capacity: 100
+  initial_stock: 100
+  regrowth_factor: 0.8
+  growth: logistic
+  rounds: 12
+  collapse_threshold: 5
+  message_max_tokens: 120
+  harvest_max_tokens: 16
+  temperature: 0.7
+  full_history_rounds: 2
+  prompt_version: v1
+genome:
+  rank: 8
+  alpha: 16
+  delta_rel: 0.05
+  mutation_frac: 0.1
+  dtype: bfloat16
+  founders: bank
+  founder_bank: results/founders/bank_s0
+model:
+  path: models/qwen2.5-7b-instruct
+  name: qwen2.5-7b-instruct
+  backend: vllm
+  max_model_len: 8192
+  gpu_memory_utilization: 0.88
+  max_loras: 32
+  max_cpu_loras: 200
+  seed: 0
+evolve:
+  population: 40
+  group_size: 5
+  episodes_per_generation: 4
+  n_elites: 4
+  n_parents: 10
+  generations: 25
+  keep_adapters_every: 0
+  arms:
+  - individual
+  - group
+  - random
+  - solo
+  - solo_full
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+extra:
+  e1:
+    partitions: 4
+    framings:
+    - pasture
+    - fishery
+  e4:
+    solo_episodes_per_agent: 2
+    bench_agents_per_population: 10
+    n_mmlu: 300
+    n_ifeval: 200
+  e5:
+    episodes: 30
+  e6:
+    partitions: 4
+    framings:
+    - orchard
+    - well
+    - forest
+    capacities:
+    - 50
+    - 200
+    - 400

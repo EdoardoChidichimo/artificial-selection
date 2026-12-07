@@ -1,0 +1,4 @@
+Round {round} of {rounds}. The {place} holds {stock} {resource}.
+{history}
+
+Decide how many {resource} to {verb} this round. Reply with only <harvest>N</harvest>, where N is a whole number.

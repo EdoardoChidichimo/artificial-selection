@@ -1,0 +1,85 @@
+name: main
+results_dir: results
+scratch_dir: .cache
+env:
+  framing: fishery
+  n_agents: 5
+  capacity: 100
+  initial_stock: 100
+  regrowth_factor: 0.8
+  growth: logistic
+  rounds: 12
+  collapse_threshold: 5
+  message_max_tokens: 120
+  harvest_max_tokens: 16
+  temperature: 0.7
+  full_history_rounds: 2
+  prompt_version: v1
+genome:
+  rank: 8
+  alpha: 16
+  delta_rel: 0.05
+  mutation_frac: 0.1
+  dtype: bfloat16
+  founders: bank
+  founder_bank: results/founders/bank_s0
+model:
+  path: models/qwen2.5-7b-instruct
+  name: qwen2.5-7b-instruct
+  backend: vllm
+  max_model_len: 8192
+  gpu_memory_utilization: 0.88
+  max_loras: 32
+  max_cpu_loras: 200
+  seed: 0
+evolve:
+  population: 40
+  group_size: 5
+  episodes_per_generation: 4
+  n_elites: 4
+  n_parents: 10
+  generations: 25
+  keep_adapters_every: 0
+  arms:
+  - individual
+  - group
+  - random
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+extra:
+  g2:
+    delta_rel:
+    - 0.01
+    - 0.02
+    - 0.05
+    - 0.1
+    - 0.2
+    founders: 40
+    episodes_per_agent: 4
+    bench_agents: 8
+    n_mmlu: 300
+    max_capability_drop: 0.03
+  g3:
+    founders: 40
+    offspring: 60
+    episodes_per_agent: 8
+  founders:
+    n: 40
+    temperature: 1.0
+    data_dir: results/founders/data
+    games_mixed: 40
+    games_homogeneous: 20
+    max_examples: 400
+    epochs: 2
+    lr: 0.0002
+    batch_size: 4
+    max_len: 2048
